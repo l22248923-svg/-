@@ -1,0 +1,158 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                   ESTETIC - Косметологический центр                        ║
+║                        Полная структура проекта                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+УП/ (Корневая директория)
+
+frontend/                              ✅ Фронтенд приложение
+├── index.html                         - Главная HTML страница (SPA)
+├── css/
+│   └── style.css                      - Стили приложения (32KB)
+├── js/
+│   ├── config.js                      - Конфигурация API
+│   ├── api.js                         - REST API клиент
+│   ├── auth.js                        - Управление аутентификацией
+│   └── app.js                         - Основная логика
+└── assets/
+    ├── 2.jpeg                         - Изображение героя
+    └── 3.jpg                          - Карта расположения
+
+backend/                               ✅ REST API Backend (Flask)
+├── app.py                             - Главное приложение
+├── config.py                          - Конфигурация
+├── requirements.txt                   - Python зависимости
+├── README.md                          - Backend документация
+├── db/
+│   ├── __init__.py
+│   └── init.py                        - Инициализация SQLite3
+├── controllers/
+│   ├── users_controller.py
+│   ├── services_controller.py
+│   ├── appointments_controller.py
+│   ├── certificates_controller.py
+│   ├── centers_controller.py
+│   ├── auth_controller.py
+│   ├── callback_controller.py
+│   └── __init__.py
+├── routes/
+│   ├── users.py
+│   ├── services.py
+│   ├── appointments.py
+│   ├── certificates.py
+│   ├── centers.py
+│   ├── auth.py
+│   ├── callback.py
+│   └── __init__.py
+└── utils/
+    ├── validation.py
+    ├── response.py
+    └── __init__.py
+
+Документация:
+├── README.md                          - Полная документация
+├── QUICKSTART.md                      - Инструкция запуска
+└── PROJECT_STRUCTURE.txt              - Этот файл
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                          ТЕХНОЛОГИЧЕСКИЙ СТЕК                              ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+FRONTEND
+├─ HTML5
+├─ CSS3 (Flexbox, Grid)
+├─ Vanilla JavaScript (ES6+)
+├─ Font Awesome 6.4.0
+├─ Google Fonts
+└─ Local Storage для авторизации
+
+BACKEND
+├─ Python 3.8+
+├─ Flask 3.0.0
+├─ Flask-CORS 4.0.0
+├─ SQLite3
+└─ REST API architecture
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                         API ENDPOINTS (19 total)                           ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+АУТЕНТИФИКАЦИЯ
+├─ POST   /api/auth/login
+├─ POST   /api/auth/register
+└─ POST   /api/auth/reset-password
+
+ПОЛЬЗОВАТЕЛИ (5)
+├─ GET    /api/users
+├─ GET    /api/users/<id>
+├─ POST   /api/users
+├─ PUT    /api/users/<id>
+└─ DELETE /api/users/<id>
+
+УСЛУГИ (5)
+├─ GET    /api/services
+├─ GET    /api/services/<id>
+├─ POST   /api/services
+├─ PUT    /api/services/<id>
+└─ DELETE /api/services/<id>
+
+ЗАПИСИ (5)
+├─ GET    /api/appointments
+├─ GET    /api/appointments/<id>
+├─ POST   /api/appointments
+├─ PUT    /api/appointments/<id>
+└─ DELETE /api/appointments/<id>
+
+ЦЕНТРЫ (5)
+├─ GET    /api/centers
+├─ GET    /api/centers/<id>
+├─ POST   /api/centers
+├─ PUT    /api/centers/<id>
+└─ DELETE /api/centers/<id>
+
+СЕРТИФИКАТЫ (5)
+├─ GET    /api/certificates
+├─ GET    /api/certificates/<id>
+├─ POST   /api/certificates
+├─ PUT    /api/certificates/<id>
+└─ DELETE /api/certificates/<id>
+
+CALLBACK
+└─ POST   /api/callback
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                        ТАБЛИЦЫ БД (SQLite3)                               ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+АВТОМАТИЧЕСКИ СОЗДАЮТСЯ при первом запуске:
+
+centers        - Косметологические центры
+users          - Пользователи системы
+services       - Услуги и процедуры
+appointments   - Записи на приемы
+certificates   - Сертификаты
+statuses       - Статусы записей
+roles          - Роли пользователей
+duties         - Должности специалистов
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                           БЫСТРЫЙ СТАРТ (2 ШАГА)                          ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+BACKEND (Terminal 1):
+cd backend
+pip install -r requirements.txt
+python app.py
+➜ http://localhost:5000
+
+FRONTEND (Terminal 2):
+cd frontend
+python -m http.server 8000
+➜ http://localhost:8000
+
+═══════════════════════════════════════════════════════════════════════════════
+
+✅ ПРИЛОЖЕНИЕ ПОЛНОСТЬЮ ГОТОВО К ИСПОЛЬЗОВАНИЮ!
+
+Полная инструкция: см. QUICKSTART.md
+Полная документация: см. README.md

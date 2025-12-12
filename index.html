@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESTETIC | Премиальная косметология</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Декоративные элементы -->
+    <div class="decoration-circle circle-1"></div>
+    <div class="decoration-circle circle-2"></div>
+
+    <!-- Верхняя полоса с контактами -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div class="contact-info">
+                <div><i class="fas fa-map-marker-alt"></i> Кострома, ТЦ "Шкатулка", ул. Советская 28</div>
+                <div><i class="fas fa-phone"></i> +7(877)000-34-52</div>
+                <div><i class="fas fa-clock"></i> Пн-Пт: 9:00-20:00, Сб-Вс: 10:00-18:00</div>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-vk"></i></a>
+                <a href="#"><i class="fab fa-telegram"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Шапка с навигацией -->
+    <header>
+        <div class="container">
+            <div class="navbar">
+                <a href="#" class="logo" data-page="home">
+                    <div class="logo-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>ESTETIC</h1>
+                        <p>ПРЕМИАЛЬНАЯ КОСМЕТОЛОГИЯ</p>
+                    </div>
+                </a>
+
+                <ul class="nav-links">
+                    <li><a href="#" class="nav-link active" data-page="home">Главная</a></li>
+                    <li><a href="#" class="nav-link" data-page="services">Услуги</a></li>
+                    <li><a href="#" class="nav-link" data-page="reviews">Отзывы</a></li>
+                    <li><a href="#" class="nav-link" data-page="promotions">Акции</a></li>
+                    <li><a href="#" class="nav-link" data-page="about">О нас</a></li>
+                    <li><a href="#" class="nav-link" data-page="contacts">Контакты</a></li>
+                </ul>
+                <button class="btn btn-outline" data-page="login">
+                    <i class="fas">Войти</i>
+                </button>
+    </header>
+
+    <!-- Основной контент -->
+    <main>
+        <div class="container">
+            <!-- Главная страница -->
+            <div id="home" class="page active">
+                <section class="hero">
+                    <div class="hero-content">
+                        <h2>Красота — это <span>гармония</span> здоровья и уверенности</h2>
+                        <p>Доверьте свою красоту профессионалам премиальной косметологии "ESTETIC". Инновационные
+                            методики, безопасные процедуры и индивидуальный подход к каждому клиенту.</p>
+                        <div class="hero-btns">
+                            <button class="btn btn-primary" data-page="services">
+                                <i class="fas fa-spa"></i> Наши услуги
+                            </button>
+                            <button class="btn btn-outline" data-page="callback">
+                                <i class="fas fa-star"></i> Записаться онлайн
+                            </button>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="assets/2.jpeg">
+                    </div>
+                </section>
+
+                <section class="features">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <h3>Профессионализм</h3>
+                        <p>Квалифицированные специалисты с медицинским образованием и многолетним опытом работы в
+                            области косметологии.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Безопасность</h3>
+                        <p>Используем только сертифицированные препараты и оборудование, соблюдаем все стандарты
+                            безопасности.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>Индивидуальный подход</h3>
+                        <p>Разрабатываем персональные программы ухода с учетом особенностей вашей кожи и эстетических
+                            целей.</p>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Страница входа/регистрации -->
+            <div id="login" class="page">
+                <div class="page-header">
+                    <h2>Вход в систему</h2>
+                    <a href="#" class="back-link" data-page="home"><i class="fas fa-arrow-left"></i> На главную</a>
+                </div>
+
+                <div class="auth-container">
+                    <div class="auth-tabs">
+                        <div class="auth-tab active" data-tab="login">Вход</div>
+                        <div class="auth-tab" data-tab="register">Регистрация</div>
+                    </div>
+
+                    <!-- Модальное окно восстановления пароля -->
+                    <div id="forgot-password-modal" class="modal">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h3>Восстановление пароля</h3>
+                                <button class="modal-close">&times;</button>
+                            </div>
+                            <div class="modal-body">
+                                <p>Введите ваш email, и мы отправим вам ссылку для восстановления пароля</p>
+                                <div class="form-group">
+                                    <label for="forgot-email">Email</label>
+                                    <input type="email" id="forgot-email" class="form-control" placeholder="Введите ваш email" required>
+                                </div>
+                                <button id="send-reset-link" class="btn btn-primary" style="width: 100%;">
+                                    <i class="fas fa-paper-plane"></i> Отправить ссылку
+                                </button>
+                                <div class="modal-footer">
+                                    <p>Вспомнили пароль? <a href="#" class="switch-to-login">Войти</a></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="auth-content">
+                        <!-- Форма входа -->
+                        <form id="login-form" class="auth-form active">
+                            <div class="form-group">
+                                <label for="login-email">Email</label>
+                                <input type="email" id="login-email" class="form-control"
+                                    placeholder="Введите ваш email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="login-password">Пароль</label>
+                                <input type="password" id="login-password" class="form-control"
+                                    placeholder="Введите пароль" required>
+                            </div>
+
+                            <div class="form-options">
+                                <div class="remember-me">
+                                    <input type="checkbox" id="remember-me">
+                                    <label for="remember-me">Запомнить меня</label>
+                                </div>
+                                <a href="#" id="forgot-password-modal" class="forgot-password">Забыли пароль?</a>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary" style="width: 100%; padding: 16px;">
+                                <i class="fas fa-sign-in-alt"></i>Войти
+                            </button>
+
+                            <div class="form-footer">
+                                <p>Еще нет аккаунта? <a href="#" id="switch-to-register">Зарегистрируйтесь</a></p>
+                            </div>
+                        </form>
+
+                        <!-- Форма регистрации -->
+                        <form id="register-form" class="auth-form">
+                            <div class="form-group">
+                                <label for="register-name">Имя и фамилия</label>
+                                <input type="text" id="register-name" class="form-control"
+                                    placeholder="Введите ваше имя и фамилию" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="register-email">Email</label>
+                                <input type="email" id="register-email" class="form-control"
+                                    placeholder="Введите ваш email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="register-phone">Телефон</label>
+                                <input type="tel" id="register-phone" class="form-control"
+                                    placeholder="+7 (999) 999-99-99" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="register-password">Пароль</label>
+                                <input type="password" id="register-password" class="form-control"
+                                    placeholder="Создайте пароль" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="register-confirm">Подтверждение пароля</label>
+                                <input type="password" id="register-confirm" class="form-control"
+                                    placeholder="Повторите пароль" required>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary" style="width: 100%; padding: 16px;">
+                                <i class="fas fa-user-plus"></i> Зарегистрироваться
+                            </button>
+
+                            <div class="form-footer">
+                                <p>Уже есть аккаунт? <a href="#" id="switch-to-login">Войдите</a></p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Профиль пользователя -->
+            <div id="profile" class="page">
+                <div class="page-header">
+                    <h2>Мой профиль</h2>
+                    <div>
+                        <a href="#" class="back-link" data-page="home"><i class="fas fa-arrow-left"></i> На главную</a>
+                        <button class="btn btn-small btn-outline" id="logout-btn" style="margin-left: 10px;">
+                            <i class="fas fa-sign-out-alt"></i> Выйти
+                        </button>
+                    </div>
+                </div>
+
+                <div class="profile-container">
+                    <div class="profile-header">
+                        <div class="profile-avatar" id="profile-avatar">А</div>
+                        <div class="profile-info">
+                            <h3 id="profile-fullname">Анна Иванова</h3>
+                            <p><i class="fas fa-envelope"></i> <span id="profile-email">anna@example.com</span></p>
+                            <p><i class="fas fa-phone"></i> <span id="profile-phone">+7 (999) 123-45-67</span></p>
+                            <p><i class="fas fa-calendar-alt"></i> Клиент с <span id="profile-since">января 2024</span>
+                            </p>
+                            <button class="btn btn-small btn-outline" id="edit-profile" style="margin-top: 15px;">
+                                <i class="fas fa-edit"></i> Редактировать профиль
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="profile-stats">
+                        <div class="stat-card">
+                            <div class="stat-value" id="total-visits">12</div>
+                            <div class="stat-label">Всего посещений</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value" id="upcoming-visits">3</div>
+                            <div class="stat-label">Предстоящие визиты</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value" id="total-spent">48 500</div>
+                            <div class="stat-label">Потрачено всего, ₽</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value" id="loyalty-points">1 250</div>
+                            <div class="stat-label">Бонусных баллов</div>
+                        </div>
+                    </div>
+
+                    <div class="profile-services">
+                        <div class="services-tabs">
+                            <button class="service-tab active" data-tab="upcoming">Предстоящие визиты</button>
+                            <button class="service-tab" data-tab="completed">Завершенные процедуры</button>
+                            <button class="service-tab" data-tab="favorites">Избранные услуги</button>
+                        </div>
+
+                        <!-- Предстоящие визиты -->
+                        <div id="upcoming-services" class="services-list active">
+                            <div class="service-item">
+                                <div class="service-details">
+                                    <h4>RF-лифтинг лица и шеи</h4>
+                                    <p><i class="far fa-calendar"></i> 15 декабря 2024, 14:30</p>
+                                    <p><i class="fas fa-user-md"></i> Специалист: Голубова Яна Александровна</p>
+                                    <span class="service-status status-upcoming">Запланировано</span>
+                                </div>
+                                <div class="service-price">6 000 ₽</div>
+                            </div>
+
+                            <div class="service-item">
+                                <div class="service-details">
+                                    <h4>Комбинированный пилинг</h4>
+                                    <p><i class="far fa-calendar"></i> 22 декабря 2024, 11:00</p>
+                                    <p><i class="fas fa-user-md"></i> Специалист: Мужичка Евгения Валерьевна</p>
+                                    <span class="service-status status-upcoming">Подтверждено</span>
+                                </div>
+                                <div class="service-price">7 000 ₽</div>
+                            </div>
+
+                            <div class="service-item">
+                                <div class="service-details">
+                                    <h4>Массаж лица</h4>
+                                    <p><i class="far fa-calendar"></i> 10 января 2025, 16:45</p>
+                                    <p><i class="fas fa-user-md"></i> Специалист: Генеральный Морий Валерьевич</p>
+                                    <span class="service-status status-upcoming">Ожидание</span>
+                                </div>
+                                <div class="service-price">5 000 ₽</div>
+                            </div>
+                        </div>
+
+                        <!-- Завершенные процедуры -->
+                        <div id="completed-services" class="services-list">
+                            <div class="service-item">
+                                <div class="service-details">
+                                    <h4>Лазерная эпиляция (голени+колени)</h4>
+                                    <p><i class="far fa-calendar"></i> 5 ноября 2024, 10:00</p>
+                                    <p><i class="fas fa-user-md"></i> Специалист: Голубова Яна Александровна</p>
+                                    <span class="service-status status-completed">Выполнено</span>
+                                </div>
+                                <div class="service-price">8 400 ₽</div>
+                            </div>
+
+                            <div class="service-item">
+                                <div class="service-details">
+                                    <h4>Консультация косметолога</h4>
+                                    <p><i class="far fa-calendar"></i> 15 октября 2024, 12:30</p>
+                                    <p><i class="fas fa-user-md"></i> Специалист: Мужичка Евгения Валерьевна</p>
+                                    <span class="service-status status-completed">Выполнено</span>
+                                </div>
+                                <div class="service-price">1 500 ₽</div>
+                            </div>
+
+                            <div class="service-item">
+                                <div class="service-details">
+                                    <h4>Уход за кожей лица</h4>
+                                    <p><i class="far fa-calendar"></i> 28 сентября 2024, 15:15</p>
+                                    <p><i class="fas fa-user-md"></i> Специалист: Генеральный Морий Валерьевич</p>
+                                    <span class="service-status status-completed">Выполнено</span>
+                                </div>
+                                <div class="service-price">4 500 ₽</div>
+                            </div>
+
+                            <div class="service-item">
+                                <div class="service-details">
+                                    <h4>Микротоковая терапия</h4>
+                                    <p><i class="far fa-calendar"></i> 10 сентября 2024, 14:00</p>
+                                    <p><i class="fas fa-user-md"></i> Специалист: Голубова Яна Александровна</p>
+                                    <span class="service-status status-completed">Выполнено</span>
+                                </div>
+                                <div class="service-price">10 000 ₽</div>
+                            </div>
+                        </div>
+
+                        <!-- Избранные услуги -->
+                        <div id="favorite-services" class="services-list">
+                            <div class="empty-state">
+                                <i class="far fa-star"></i>
+                                <h4>Нет избранных услуг</h4>
+                                <p>Добавляйте услуги в избранное, чтобы быстро записываться на них</p>
+                                <button class="btn btn-outline" data-page="services" style="margin-top: 20px;">
+                                    <i class="fas fa-spa"></i> Перейти к услугам
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Услуги -->
+            <div id="services" class="page">
+                <div class="page-header">
+                    <h2>Наши услуги</h2>
+                    <a href="#" class="back-link" data-page="home"><i class="fas fa-arrow-left"></i> На главную</a>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-microchip"></i>
+                        </div>
+                        <h4>Аппаратная косметология</h4>
+                        <p>Современные аппаратные методики омоложения, коррекции контуров лица и тела с использованием
+                            передовых технологий.</p>
+                        <a href="#" class="service-link" data-page="prices">Подробнее <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-dna"></i>
+                        </div>
+                        <h4>Генетические тесты</h4>
+                        <p>Индивидуальный подход на основе генетического анализа для определения оптимальных процедур и
+                            ухода за кожей.</p>
+                        <a href="#" class="service-link" data-page="prices">Подробнее <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-syringe"></i>
+                        </div>
+                        <h4>Инъекционная косметология</h4>
+                        <p>Безопасные инъекционные методики омоложения, коррекции морщин и восстановления объема.</p>
+                        <a href="#" class="service-link" data-page="prices">Подробнее <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h4>Лазерная эпиляция</h4>
+                        <p>Безболезненное удаление волос лазером любой зоны тела с длительным результатом.</p>
+                        <a href="#" class="service-link" data-page="prices">Подробнее <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-hand-sparkles"></i>
+                        </div>
+                        <h4>Ручной массаж лица</h4>
+                        <p>Профессиональный массаж для улучшения тонуса кожи, лимфодренажа и омоложения.</p>
+                        <a href="#" class="service-link" data-page="prices">Подробнее <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-spa"></i>
+                        </div>
+                        <h4>Эстетическая косметология</h4>
+                        <p>Комплексные программы ухода за кожей лица, направленные на улучшение внешнего вида и здоровья
+                            кожи.</p>
+                        <a href="#" class="service-link" data-page="prices">Подробнее <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-tint"></i>
+                        </div>
+                        <h4>IV-терапия</h4>
+                        <p>Внутривенные инъекции витаминов и микроэлементов для оздоровления организма и улучшения
+                            состояния кожи.</p>
+                        <a href="#" class="service-link" data-page="prices">Подробнее <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-user-md"></i>
+                        </div>
+                        <h4>Приемы специалистов</h4>
+                        <p>Консультации косметологов, дерматологов и других специалистов для комплексного подхода к
+                            красоте и здоровью.</p>
+                        <a href="#" class="service-link" data-page="prices">Подробнее <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h4>Уход за телом</h4>
+                        <p>Комплексные программы ухода за кожей тела, коррекции фигуры и антицеллюлитные процедуры.</p>
+                        <a href="#" class="service-link" data-page="prices">Подробнее <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Прайс -->
+            <div id="prices" class="page">
+                <div class="page-header">
+                    <h2>Прайс-лист</h2>
+                    <a href="#" class="back-link" data-page="home"><i class="fas fa-arrow-left"></i> На главную</a>
+                </div>
+
+                <div class="price-list">
+                    <div class="price-item">
+                        <div class="price-name">RF-лифтинг лицо+шея 10 сеансов</div>
+                        <div class="price-value">12 000 ₽</div>
+                    </div>
+                    <div class="price-item">
+                        <div class="price-name">RF-лифтинг лицо+шея 5 сеансов</div>
+                        <div class="price-value">6 000 ₽</div>
+                    </div>
+                    <div class="price-item">
+                        <div class="price-name">RF-лифтинг (тело - 1 любая зона) 10 сеансов</div>
+                        <div class="price-value">13 500 ₽</div>
+                    </div>
+                    <div class="price-item">
+                        <div class="price-name">RF-лифтинг (тело - 1 любая зона) 5 сеансов</div>
+                        <div class="price-value">6 750 ₽</div>
+                    </div>
+                    <div class="price-item">
+                        <div class="price-name">Комбинированный пилинг - 2 процедуры</div>
+                        <div class="price-value">7 000 ₽</div>
+                    </div>
+                    <div class="price-item">
+                        <div class="price-name">Комбинированный пилинг 4 процедуры</div>
+                        <div class="price-value">14 000 ₽</div>
+                    </div>
+                    <div class="price-item">
+                        <div class="price-name">Лазерная эпиляция - 12 сеансов</div>
+                        <div class="price-value">17 800 ₽</div>
+                    </div>
+                    <div class="price-item">
+                        <div class="price-name">Лазерная эпиляция - голени+колени 6 сеансов</div>
+                        <div class="price-value">8 400 ₽</div>
+                    </div>
+                    <div class="price-item">
+                        <div class="price-name">Лазерная эпиляция - ноги полностью 12 сеансов</div>
+                        <div class="price-value">30 000 ₽</div>
+                    </div>
+                    <div class="price-item">
+                        <div class="price-name">Массаж вакуумный - 10 сеансов</div>
+                        <div class="price-value">12 000 ₽</div>
+                    </div>
+                    <div class="price-item">
+                        <div class="price-name">Массаж лица 10 сеансов</div>
+                        <div class="price-value">10 000 ₽</div>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 40px;">
+                    <button class="btn btn-primary" data-page="callback" style="padding: 15px 40px; font-size: 16px;">
+                        <i class="fas fa-calendar-check"></i> Записаться на консультацию
+                    </button>
+                </div>
+            </div>
+
+            <!-- Отзывы -->
+            <div id="reviews" class="page">
+                <div class="page-header">
+                    <h2>Отзывы наших клиентов</h2>
+                    <a href="#" class="back-link" data-page="home"><i class="fas fa-arrow-left"></i> На главную</a>
+                </div>
+
+                <div class="reviews-grid">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="review-author">
+                                <div class="author-avatar">Ю</div>
+                                <div class="author-info">
+                                    <h4>Юлия</h4>
+                                    <p>Клиент</p>
+                                </div>
+                            </div>
+                            <div class="review-date">26 октября 2025</div>
+                        </div>
+                        <div class="review-text">
+                            Обратилась в "Estetic" для коррекции возрастных изменений. Результат превзошел все ожидания!
+                            Кожа стала более упругой и свежей. Специалисты очень внимательные, все объяснили и подобрали
+                            оптимальную программу.
+                        </div>
+                        <div class="review-doctor">
+                            <i class="fas fa-user-md"></i>
+                            <span>Врач: Иванов Виталий Алексеевич</span>
+                        </div>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="review-author">
+                                <div class="author-avatar">Е</div>
+                                <div class="author-info">
+                                    <h4>Екатерина</h4>
+                                    <p>Клиент</p>
+                                </div>
+                            </div>
+                            <div class="review-date">26 октября 2025</div>
+                        </div>
+                        <div class="review-text">
+                            Делала лазерную эпиляцию в клинике. Процедура прошла комфортно, результат отличный! Персонал
+                            очень вежливый и профессиональный. Обязательно буду рекомендовать эту клинику подругам.
+                        </div>
+                        <div class="review-doctor">
+                            <i class="fas fa-user-md"></i>
+                            <span>Врач: Степанова Мария Анатольевна</span>
+                        </div>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="review-author">
+                                <div class="author-avatar">Т</div>
+                                <div class="author-info">
+                                    <h4>Татьяна</h4>
+                                    <p>Клиент</p>
+                                </div>
+                            </div>
+                            <div class="review-date">28 октября 2025</div>
+                        </div>
+                        <div class="review-text">
+                            Хожу на регулярные процедуры по уходу за кожей лица. Всегда качественный сервис,
+                            индивидуальный подход и видимый результат. Очень довольна атмосферой в клинике и
+                            профессионализмом сотрудников.
+                        </div>
+                        <div class="review-doctor">
+                            <i class="fas fa-user-md"></i>
+                            <span>Врач: Голубкова Яна Александровна</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Новости -->
+            <div id="news" class="page">
+                <div class="page-header">
+                    <h2>Новости клиники</h2>
+                    <a href="#" class="back-link" data-page="home"><i class="fas fa-arrow-left"></i> На главную</a>
+                </div>
+
+                <div class="news-grid">
+                    <div class="news-card">
+                        <div class="news-date">14 ноября 2025</div>
+                        <div class="news-content">
+                            <h3>Новая программа коррекции кожи</h3>
+                            <p>Мы запустили новую программу коррекции кожи с использованием инновационных методик,
+                                которая будет действовать с 1 сентября до 30 сентября 2025 года.</p>
+                        </div>
+                    </div>
+
+                    <div class="news-card">
+                        <div class="news-date">1 декабря 2025</div>
+                        <div class="news-content">
+                            <h3>Новинка в уходе за кожей</h3>
+                            <p>В нашем арсенале появилась новейшая линия профессиональной косметики для ухода за кожей,
+                                которая обеспечивает максимальную эффективность процедур.</p>
+                        </div>
+                    </div>
+
+                    <div class="news-card">
+                        <div class="news-date">10 октября 2025</div>
+                        <div class="news-content">
+                            <h3>Повышение квалификации специалистов</h3>
+                            <p>Наши косметологи прошли обучение по новым методикам аппаратной косметологии и готовы
+                                предложить клиентам самые современные процедуры.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Акции -->
+            <div id="promotions" class="page">
+                <div class="page-header">
+                    <h2>Акции и специальные предложения</h2>
+                    <a href="#" class="back-link" data-page="home"><i class="fas fa-arrow-left"></i> На главную</a>
+                </div>
+
+                <div class="promotions-grid">
+                    <div class="promotion-card">
+                        <div class="promotion-date">До 31 декабря 2025</div>
+                        <div class="promotion-content">
+                            <h3>Ко дню рождения</h3>
+                            <p>Клиентам предлагается специальная скидка 15% на любые процедуры в течение месяца до и
+                                после дня рождения.</p>
+                        </div>
+                    </div>
+
+                    <div class="promotion-card">
+                        <div class="promotion-date">Постоянная акция</div>
+                        <div class="promotion-content">
+                            <h3>Программа лояльности</h3>
+                            <p>Для постоянных клиентов действует система бонусов, где каждая процедура приносит баллы,
+                                которые можно обменять на бесплатные услуги или скидки.</p>
+                        </div>
+                    </div>
+
+                    <div class="promotion-card">
+                        <div class="promotion-date">Спецпредложение</div>
+                        <div class="promotion-content">
+                            <h3>Комплексные программы со скидкой</h3>
+                            <p>При покупке комплексной программы ухода за кожей лица или тела действует специальная
+                                скидка до 25%.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- О клинике -->
+            <div id="about" class="page">
+                <div class="page-header">
+                    <h2>О клинике</h2>
+                    <a href="#" class="back-link" data-page="home"><i class="fas fa-arrow-left"></i> На главную</a>
+                </div>
+
+                <div class="feature-card" style="margin-bottom: 30px; text-align: left;">
+                    <p>Косметологический центр "ESTETIC" в Костроме — это современная клиника эстетической медицины, где
+                        гармонично сочетаются передовые технологии, профессионализм врачей и индивидуальный подход к
+                        каждому клиенту.</p>
+
+                    <p style="margin-top: 20px;">Мы верим, что забота о красоте и внешности является неотъемлемой частью
+                        поддержания общего здоровья и благополучия. Наша миссия — помочь каждому клиенту не только
+                        улучшить свой внешний вид, но и обрести уверенность в себе, почувствовать гармонию между
+                        внутренним состоянием и внешней привлекательностью.</p>
+                </div>
+
+                <div class="features" style="margin-bottom: 40px;">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-stethoscope"></i>
+                        </div>
+                        <h3>Медицинский подход</h3>
+                        <p>Все процедуры выполняются специалистами с медицинским образованием в строгом соответствии с
+                            медицинскими стандартами.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-clinic-medical"></i>
+                        </div>
+                        <h3>Современное оборудование</h3>
+                        <p>Мы используем только сертифицированное оборудование от ведущих мировых производителей в
+                            области косметологии.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Команда профессионалов</h3>
+                        <p>Наши специалисты регулярно проходят повышение квалификации и участвуют в международных
+                            конференциях.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Контакты -->
+            <div id="contacts" class="page">
+                <div class="page-header">
+                    <h2>Контакты</h2>
+                    <a href="#" class="back-link" data-page="home"><i class="fas fa-arrow-left"></i> На главную</a>
+                </div>
+
+                <div class="contacts-grid">
+                    <div class="contact-info-card">
+                        <h3><i class="fas fa-map-marker-alt"></i> Наш адрес</h3>
+                        <div class="contact-detail">
+                            <i class="fas fa-building"></i>
+                            <div>
+                                <p>Косметология "ESTETIC"</p>
+                                <p>г. Кострома, ТЦ "Шкатулка", ул. Советская 28, 2 этаж</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <p>Телефон для записи</p>
+                                <p>+7 (877) 000-34-52</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <p>Режим работы</p>
+                                <p>Пн-Пт: 9:00 - 20:00</p>
+                                <p>Сб-Вс: 10:00 - 18:00</p>
+                            </div>
+                        </div>
+
+                        <div class="transport-info">
+                            <h4>Схема проезда</h4>
+                            <p><strong>Проезд автобусами:</strong> 114, 101 - остановка "Крестьянская улица"</p>
+                            <p><strong>Проезд автобусами:</strong> 57, 16, 21 - остановка "Советская улица"</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <h3><i class="fas fa-map"></i> Расположение</h3>
+                        <div class="map-placeholder">
+                            <div style="text-align: center; z-index: 2;">
+                                <i class="fas fa-map-marked-alt" style="font-size: 50px; margin-bottom: 15px;"></i>
+                                <img src="assets/3.jpg">
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 25px;">
+                            <h4 style="margin-bottom: 15px;">Рядом находятся:</h4>
+                            <ul style="margin-left: 20px; color: #666; line-height: 1.8;">
+                                <li>Торговый центр "Шкатулка"</li>
+                                <li>Дом художника</li>
+                                <li>Музей истории Костромы</li>
+                                <li>Средняя школа №15</li>
+                                <li>Парк культуры и отдыха</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Форма обратного звонка -->
+            <div id="callback" class="page">
+                <div class="callback-form">
+                    <h2>Заказать обратный звонок</h2>
+                    <p>Заполните форму и мы свяжемся с вами для выбора удобного времени приема!</p>
+
+                    <div id="callback-form-container">
+                        <form id="callbackForm">
+                            <div class="form-group">
+                                <label for="name">Введите ваше имя</label>
+                                <input type="text" id="name" class="form-control" placeholder="Иванова Анна" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Ваш телефон</label>
+                                <input type="tel" id="phone" class="form-control" placeholder="+7 (999) 999-99-99"
+                                    required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="service">Интересующая услуга (необязательно)</label>
+                                <select id="service" class="form-control">
+                                    <option value="">Выберите услугу</option>
+                                    <option value="1">Аппаратная косметология</option>
+                                    <option value="2">Инъекционная косметология</option>
+                                    <option value="3">Лазерная эпиляция</option>
+                                    <option value="4">Консультация специалиста</option>
+                                    <option value="5">Другое</option>
+                                </select>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary"
+                                style="width: 100%; padding: 18px; font-size: 16px; margin-top: 10px;">
+                                <i class="fas fa-paper-plane"></i> Отправить заявку
+                            </button>
+                        </form>
+
+                        <p class="form-note">Отправляя заявку, вы даете согласие на обработку персональных данных в
+                            соответствии с политикой конфиденциальности.</p>
+                    </div>
+
+                    <div id="callback-success" style="display: none;">
+                        <div class="success-message">
+                            <i class="fas fa-check-circle"></i>
+                            <h3>Спасибо за заявку!</h3>
+                            <p>Мы свяжемся с вами в ближайшее время для уточнения деталей.</p>
+                            <button class="btn btn-outline" style="margin-top: 25px;" data-page="home">
+                                <i class="fas fa-home"></i> Вернуться на главную страницу
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Подвал -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>ESTETIC</h3>
+                    <p style="color: #ddd; line-height: 1.7; margin-top: 10px;">Премиальная косметология в Костроме.
+                        Современные методики, безопасные процедуры, профессиональный подход к красоте и здоровью.</p>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Навигация</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" data-page="home">Главная</a></li>
+                        <li><a href="#" data-page="services">Услуги</a></li>
+                        <li><a href="#" data-page="prices">Прайс</a></li>
+                        <li><a href="#" data-page="reviews">Отзывы</a></li>
+                        <li><a href="#" data-page="news">Новости</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Информация</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" data-page="about">О клинике</a></li>
+                        <li><a href="#" data-page="contacts">Контакты</a></li>
+                        <li><a href="#" data-page="promotions">Акции</a></li>
+                        <li><a href="#" data-page="callback">Записаться на прием</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Контакты</h3>
+                    <div style="color: #ddd; line-height: 1.8; margin-top: 10px;">
+                        <p><i class="fas fa-map-marker-alt" style="color: var(--secondary); margin-right: 10px;"></i>
+                            Кострома, ТЦ "Шкатулка", ул. Советская 28</p>
+                        <p><i class="fas fa-phone" style="color: var(--secondary); margin-right: 10px;"></i> +7 (877)
+                            000-34-52</p>
+                        <p><i class="fas fa-clock" style="color: var(--secondary); margin-right: 10px;"></i> Пн-Пт:
+                            9:00-20:00, Сб-Вс: 10:00-18:00</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2025 Косметология "ESTETIC". Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
